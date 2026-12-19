@@ -1,6 +1,6 @@
 {
-    "versionCode":  7,
-    "versionName":  "2.0.6",
-    "notes":  "Lists sorted by aisle, your usuals, I\u0027m at the store alerts, prices and totals, item photos, a home screen widget, reminders near a store, and a barcode scanner.",
-    "file":  "listspot-7.apk"
+    "versionCode":  8,
+    "versionName":  "2.0.7",
+    "notes":  "English or Spanish: pick it in Settings. The mic listens in both and works offline. / Inglés o español: elígelo en Ajustes. El micrófono entiende los dos y funciona sin señal.",
+    "file":  "listspot-8.apk"
 }
