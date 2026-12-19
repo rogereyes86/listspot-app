@@ -1,6 +1,6 @@
 {
-    "versionCode":  8,
-    "versionName":  "2.0.7",
-    "notes":  "English or Spanish: pick it in Settings. The mic listens in both and works offline. / Inglés o español: elígelo en Ajustes. El micrófono entiende los dos y funciona sin señal.",
-    "file":  "listspot-8.apk"
+    "versionCode":  9,
+    "versionName":  "2.0.8",
+    "notes":  "Offline voice download fixed: Settings \u003e Voice shows Download, then Ready. / Arreglada la descarga de voz sin señal: Ajustes \u003e Voz muestra Descargar y luego Listo.",
+    "file":  "listspot-9.apk"
 }
