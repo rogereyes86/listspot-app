@@ -1,6 +1,6 @@
 {
-    "versionCode":  9,
-    "versionName":  "2.0.8",
-    "notes":  "Offline voice download fixed: Settings \u003e Voice shows Download, then Ready. / Arreglada la descarga de voz sin señal: Ajustes \u003e Voz muestra Descargar y luego Listo.",
-    "file":  "listspot-9.apk"
+    "versionCode":  10,
+    "versionName":  "2.0.9",
+    "notes":  "Voice download: real progress bar with MB and time left, and it keeps going if you leave the app. / Descarga de voz: barra de progreso real con MB y tiempo restante, y sigue aunque salgas de la app.",
+    "file":  "listspot-10.apk"
 }
