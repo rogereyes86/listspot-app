@@ -1,6 +1,6 @@
 {
-    "versionCode":  11,
-    "versionName":  "2.0.10",
-    "notes":  "Voice packs: no more Download on packs that are ready, no more stuck 0%. / Paquetes de voz: ya no pide Descargar si está listo, ni se queda en 0%.",
-    "file":  "listspot-11.apk"
+    "versionCode":  12,
+    "versionName":  "2.0.11",
+    "notes":  "Voice packs fixed: Settings shows what\u0027s really on the phone, and Download shows Google\u0027s screen, then a progress bar, then Ready. / Paquetes de voz arreglados: Ajustes muestra lo que hay de verdad, y Descargar abre la pantalla de Google, luego la barra y luego Listo.",
+    "file":  "listspot-12.apk"
 }
