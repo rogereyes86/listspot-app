@@ -1,6 +1,6 @@
 {
-    "versionCode":  12,
-    "versionName":  "2.0.11",
-    "notes":  "Voice packs fixed: Settings shows what\u0027s really on the phone, and Download shows Google\u0027s screen, then a progress bar, then Ready. / Paquetes de voz arreglados: Ajustes muestra lo que hay de verdad, y Descargar abre la pantalla de Google, luego la barra y luego Listo.",
-    "file":  "listspot-12.apk"
+    "versionCode":  13,
+    "versionName":  "2.0.12",
+    "notes":  "Running out: ListSpot learns how long things last and suggests them before they run out",
+    "file":  "listspot-13.apk"
 }
