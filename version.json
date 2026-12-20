@@ -1,6 +1,6 @@
 {
-    "versionCode":  10,
-    "versionName":  "2.0.9",
-    "notes":  "Voice download: real progress bar with MB and time left, and it keeps going if you leave the app. / Descarga de voz: barra de progreso real con MB y tiempo restante, y sigue aunque salgas de la app.",
-    "file":  "listspot-10.apk"
+    "versionCode":  11,
+    "versionName":  "2.0.10",
+    "notes":  "Voice packs: no more Download on packs that are ready, no more stuck 0%. / Paquetes de voz: ya no pide Descargar si está listo, ni se queda en 0%.",
+    "file":  "listspot-11.apk"
 }
